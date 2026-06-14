@@ -11,6 +11,11 @@
 #include <sys/types.h>
 #include <vector>
 
+#ifndef __private_extern
+#define __private_extern __attribute__((visibility("hidden")))
+#endif
+
+
 class ion;
 class rsText;
 
@@ -50,9 +55,9 @@ typedef struct FieldLinesSaverSettings
 	int maxCharge;
 } _fieldLinesSaverSettings;
 
-__private_extern__ void setDefaults(FieldLinesSaverSettings *inSettings);
-__private_extern__ void draw(FieldLinesSaverSettings *inSettings);
-__private_extern__ void initSaver(FieldLinesSaverSettings *inSettings);
-__private_extern__ void cleanUp(FieldLinesSaverSettings *inSettings);
+__private_extern extern void setDefaults(FieldLinesSaverSettings *inSettings);
+__private_extern extern void draw(FieldLinesSaverSettings *inSettings);
+__private_extern extern void initSaver(FieldLinesSaverSettings *inSettings);
+__private_extern extern void cleanUp(FieldLinesSaverSettings *inSettings);
 
 #endif /* FieldLines_h */

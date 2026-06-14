@@ -29,39 +29,39 @@
     
     /****** non-user-modifiable immutable definitions */
 
-    IBOutlet id IBdIons;
-    IBOutlet id IBdIonsTxt;
+    IBOutlet NSSlider *IBdIons;
+    IBOutlet NSTextField *IBdIonsTxt;
 
-    IBOutlet id IBminCharge;
-    IBOutlet id IBmaxCharge;
-    IBOutlet id IBChargeTxt;
+    IBOutlet NSSlider *IBminCharge;
+    IBOutlet NSSlider *IBmaxCharge;
+    IBOutlet NSTextField *IBChargeTxt;
     
-    IBOutlet id IBdSpeed;
-    IBOutlet id IBdSpeedTxt;
+    IBOutlet NSSlider *IBdSpeed;
+    IBOutlet NSTextField *IBdSpeedTxt;
 
-    IBOutlet id IBdConstwidth;
+    IBOutlet NSButton *IBdConstwidth;
 
-    IBOutlet id IBdWidth;
-    IBOutlet id IBdWidthTxt;
+    IBOutlet NSSlider *IBdWidth;
+    IBOutlet NSTextField *IBdWidthTxt;
 
-    IBOutlet id IBdStepSize;
-    IBOutlet id IBdStepSizeTxt;
+    IBOutlet NSSlider *IBdStepSize;
+    IBOutlet NSTextField *IBdStepSizeTxt;
 
-    IBOutlet id IBdMaxSteps;
-    IBOutlet id IBdMaxStepsTxt;
+    IBOutlet NSSlider *IBdMaxSteps;
+    IBOutlet NSTextField *IBdMaxStepsTxt;
     
-    IBOutlet id IBdElectric;
+    IBOutlet NSButton *IBdElectric;
 
     int updateDelay;
-    IBOutlet id IBupdateDelay;
-    IBOutlet id IBupdateDelayTxt;
+    IBOutlet NSSlider *IBupdateDelay;
+    IBOutlet NSTextField *IBupdateDelayTxt;
     
-    IBOutlet id configureSheet;
-    IBOutlet id IBversionNumberField;
-    IBOutlet id IBmainMonitorOnly;
+    IBOutlet NSPanel *configureSheet;
+    IBOutlet NSTextField *IBversionNumberField;
+    IBOutlet NSButton *IBmainMonitorOnly;
 
-    IBOutlet id IBCancel;
-    IBOutlet id IBSave;
+    IBOutlet NSButton *IBCancel;
+    IBOutlet NSButton *IBSave;
 }
 
 - (IBAction) closeSheet_save:(id) sender;
