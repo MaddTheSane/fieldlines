@@ -132,7 +132,7 @@ void ion::update(FieldLinesSaverSettings *inSettings){
 }
 
 
-void drawfieldline(int source, float x, float y, float z, FieldLinesSaverSettings *inSettings){
+static void drawfieldline(int source, float x, float y, float z, FieldLinesSaverSettings *inSettings){
 	int i, j;
 	float charge;
 	float repulsion;

@@ -1,0 +1,390 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "21.title" : {
+      "comment" : "Class = \"NSWindow\"; title = \"Configure\"; ObjectID = \"21\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Configure"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configure"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configure"
+          }
+        }
+      }
+    },
+    "424.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"FieldLines\"; ObjectID = \"424\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "FieldLines"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FieldLines"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FieldLines"
+          }
+        }
+      }
+    },
+    "425.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"(ver#)\"; ObjectID = \"425\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "(ver#)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(ver#)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(ver#)"
+          }
+        }
+      }
+    },
+    "426.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Copyright © 1999-2010 Terence M. Welsh. All Rights Reserved.\\nmacOS port by Nick Zitzmann, based on earlier work by UselessSoftware Ltd.\"; ObjectID = \"426\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Copyright © 1999-2010 Terence M. Welsh. All Rights Reserved.\nmacOS port by Nick Zitzmann, based on earlier work by UselessSoftware Ltd."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright © 1999-2010 Terence M. Welsh. All Rights Reserved.\nmacOS port by Nick Zitzmann, based on earlier work by UselessSoftware Ltd."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright © 1999-2010 Terence M. Welsh. All Rights Reserved.\nmacOS port by Nick Zitzmann, based on earlier work by UselessSoftware Ltd."
+          }
+        }
+      }
+    },
+    "428.title" : {
+      "comment" : "Class = \"NSButtonCell\"; title = \"Cancel\"; ObjectID = \"428\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Cancel"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancella"
+          }
+        }
+      }
+    },
+    "429.title" : {
+      "comment" : "Class = \"NSButtonCell\"; title = \"Save\"; ObjectID = \"429\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Save"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva"
+          }
+        }
+      }
+    },
+    "430.title" : {
+      "comment" : "Class = \"NSButtonCell\"; title = \"Main monitor only\"; ObjectID = \"430\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Main monitor only"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moniteur principal uniquement"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo monitor principale"
+          }
+        }
+      }
+    },
+    "431.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Speed\"; ObjectID = \"431\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Speed"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vitesse"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Velocità"
+          }
+        }
+      }
+    },
+    "433.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Ions number\"; ObjectID = \"433\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Ions number"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre d'ions"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numero ioni"
+          }
+        }
+      }
+    },
+    "435.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Step Size\"; ObjectID = \"435\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step Size"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille d'une étape"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dim. Passi"
+          }
+        }
+      }
+    },
+    "437.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Max Steps\"; ObjectID = \"437\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Max Steps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximum d'étapes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max Passi"
+          }
+        }
+      }
+    },
+    "439.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Line Width\"; ObjectID = \"439\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Line Width"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Largeur de ligne"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Largh. Linea"
+          }
+        }
+      }
+    },
+    "441.title" : {
+      "comment" : "Class = \"NSButtonCell\"; title = \"Constant Width\"; ObjectID = \"441\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Constant Width"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Largeur constante"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Larghezza costante"
+          }
+        }
+      }
+    },
+    "442.title" : {
+      "comment" : "Class = \"NSButtonCell\"; title = \"Electric mode\"; ObjectID = \"442\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Electric mode"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mode électrique"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modalità Elettrica"
+          }
+        }
+      }
+    },
+    "443.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Charge value (10-10)\"; ObjectID = \"443\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Charge value (10-10)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valeur de charge (%d-%d)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valore carica (10-10)"
+          }
+        }
+      }
+    },
+    "446.title" : {
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Reinizializzazione dopo %d min.\"; ObjectID = \"446\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Reinizializzazione dopo %d min."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille d'une étape (%d)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reinizializzazione dopo %d min."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -238,50 +238,43 @@
     [IBmainMonitorOnly setState:(mainMonitorOnly ? NSOnState : NSOffState)];
     
 	[IBdIons setIntValue:settings.dIons];
-    [IBdIonsTxt setStringValue:[NSString stringWithFormat:
-								[thisBundle localizedStringForKey:@"Ions number (%d)" value:@"" table:@""], settings.dIons]];
+    [IBdIonsTxt setStringValue:[NSString localizedStringWithFormat:
+                                NSLocalizedStringFromTableInBundle(@"Ions number (%d)", nil, thisBundle, @""), settings.dIons]];
 
     [IBdSpeed setIntValue:settings.dSpeed];
-    [IBdSpeedTxt setStringValue:[NSString stringWithFormat:
-        [thisBundle localizedStringForKey:@"Speed (%d)" value:@"" table:@""], settings.dSpeed]];
+    [IBdSpeedTxt setStringValue:[NSString localizedStringWithFormat:
+                                 NSLocalizedStringFromTableInBundle(@"Speed (%d)", nil, thisBundle, @""), settings.dSpeed]];
     
     [IBdConstwidth setState:(settings.dConstwidth ? NSOnState : NSOffState)];
     
     [IBdWidth setIntValue:settings.dWidth];
-    [IBdWidthTxt setStringValue:[NSString stringWithFormat:
-        [thisBundle localizedStringForKey:@"Line Width (%d)" value:@"" table:@""], settings.dWidth]];
+    [IBdWidthTxt setStringValue:[NSString localizedStringWithFormat:
+                                 NSLocalizedStringFromTableInBundle(@"Line Width (%d)", nil, thisBundle, @""), settings.dWidth]];
 
     [IBdStepSize setIntValue:settings.dStepSize];
-    [IBdStepSizeTxt setStringValue:[NSString stringWithFormat:
-        [thisBundle localizedStringForKey:@"Step size (%d)" value:@"" table:@""], settings.dStepSize]];
+    [IBdStepSizeTxt setStringValue:[NSString localizedStringWithFormat:
+                                    NSLocalizedStringFromTableInBundle(@"Step size (%d)", nil, thisBundle, @""), settings.dStepSize]];
 
     [IBdMaxSteps setIntValue:settings.dMaxSteps];
-    [IBdMaxStepsTxt setStringValue:[NSString stringWithFormat:
-        [thisBundle localizedStringForKey:@"Max Steps (%d)" value:@"" table:@""], settings.dMaxSteps]];
+    [IBdMaxStepsTxt setStringValue:[NSString localizedStringWithFormat:
+                                    NSLocalizedStringFromTableInBundle(@"Max Steps (%d)", nil, thisBundle, @""), settings.dMaxSteps]];
 
     [IBdElectric setState:(settings.dElectric ? NSOnState : NSOffState)];
 
     [IBminCharge setIntValue:settings.minCharge];
     [IBmaxCharge setIntValue:settings.maxCharge];
-    [IBChargeTxt setStringValue:[NSString stringWithFormat:
-        [thisBundle localizedStringForKey:@"Charge value (%d-%d)" value:@"" table:@""], settings.minCharge, settings.maxCharge]];
+    [IBChargeTxt setStringValue:[NSString localizedStringWithFormat:
+                                 NSLocalizedStringFromTableInBundle(@"Charge value (%d-%d)", nil, thisBundle, @""), settings.minCharge, settings.maxCharge]];
 
     [IBupdateDelay setIntValue:updateDelay/60];
     if( updateDelay ) {
-        [IBupdateDelayTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Refresh after %d min." value:@"" table:@""], updateDelay/60]];
+        [IBupdateDelayTxt setStringValue:[NSString localizedStringWithFormat:
+                                          NSLocalizedStringFromTableInBundle(@"Refresh after %d min.", nil, thisBundle, @""), updateDelay/60]];
     }
     else {
         [IBupdateDelayTxt setStringValue:
-            [thisBundle localizedStringForKey:@"Refresh: never" value:@"" table:@""]];
+             NSLocalizedStringFromTableInBundle(@"Refresh: never", nil, thisBundle, @"")];
     }
-    
-    [IBdConstwidth setTitle:[thisBundle localizedStringForKey:@"Constant Width" value:@"" table:@""]];
-    [IBdElectric setTitle:[thisBundle localizedStringForKey:@"Electric mode" value:@"" table:@""]];
-	
-    [IBmainMonitorOnly setTitle:[thisBundle localizedStringForKey:@"Main monitor only" value:@"" table:@""]];
-    [IBCancel setTitle:[thisBundle localizedStringForKey:@"Cancel" value:@"" table:@""]];
-    [IBSave setTitle:[thisBundle localizedStringForKey:@"Save" value:@"" table:@""]];
     
 	_configuring = YES;
     return configureSheet;
@@ -295,32 +288,32 @@
     if( sender == IBdIons ) {
         fooInt = [IBdIons intValue];
         if( fooInt == 0 ) fooInt = 1;
-        [IBdIonsTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Ions number (%d)" value:@"" table:@""], fooInt]];
+        [IBdIonsTxt setStringValue:[NSString localizedStringWithFormat:
+                                    NSLocalizedStringFromTableInBundle(@"Ions number (%d)", nil, thisBundle, @""), fooInt]];
     }
     else if( sender == IBdSpeed ) {
         fooInt = [IBdSpeed intValue];
         if( fooInt == 0 ) fooInt = 1;
-        [IBdSpeedTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Speed (%d)" value:@"" table:@""], fooInt]];
+        [IBdSpeedTxt setStringValue:[NSString localizedStringWithFormat:
+                                     NSLocalizedStringFromTableInBundle(@"Speed (%d)", nil, thisBundle, @""), fooInt]];
     }
     else if( sender == IBdWidth ) {
         fooInt = [IBdWidth intValue];
         if( fooInt == 0 ) fooInt = 1;
-        [IBdWidthTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Line Width (%d)" value:@"" table:@""], fooInt]];
+        [IBdWidthTxt setStringValue:[NSString localizedStringWithFormat:
+                                     NSLocalizedStringFromTableInBundle(@"Line Width (%d)", nil, thisBundle, @""), fooInt]];
     }
     else if( sender == IBdStepSize ) {
         fooInt = [IBdStepSize intValue];
         if( fooInt == 0 ) fooInt = 1;
-        [IBdStepSizeTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Step size (%d)" value:@"" table:@""], fooInt]];
+        [IBdStepSizeTxt setStringValue:[NSString localizedStringWithFormat:
+                                        NSLocalizedStringFromTableInBundle(@"Step size (%d)", nil, thisBundle, @""), fooInt]];
     }
     else if( sender == IBdMaxSteps ) {
         fooInt = [IBdMaxSteps intValue];
         if( fooInt == 0 ) fooInt = 1;
-        [IBdMaxStepsTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Max Steps (%d)" value:@"" table:@""], fooInt]];
+        [IBdMaxStepsTxt setStringValue:[NSString localizedStringWithFormat:
+                                        NSLocalizedStringFromTableInBundle(@"Max Steps (%d)", nil, thisBundle, @""), fooInt]];
     }
     else if( sender == IBminCharge ) {
         fooInt = [IBminCharge intValue];
@@ -331,8 +324,8 @@
 		}
         if( fooInt >= [IBmaxCharge intValue] )
             [IBmaxCharge setIntValue:fooInt+1];
-        [IBChargeTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Charge value (%d-%d)" value:@"" table:@""], fooInt, [IBmaxCharge intValue]]];
+        [IBChargeTxt setStringValue:[NSString localizedStringWithFormat:
+                                     NSLocalizedStringFromTableInBundle(@"Charge value (%d-%d)", nil, thisBundle, @""), fooInt, [IBmaxCharge intValue]]];
     }
     else if( sender == IBmaxCharge ) {
         fooInt = [IBmaxCharge intValue];
@@ -343,18 +336,18 @@
 		}
         if( fooInt <= [IBminCharge intValue] )
             [IBminCharge setIntValue:fooInt-1];
-        [IBChargeTxt setStringValue:[NSString stringWithFormat:
-            [thisBundle localizedStringForKey:@"Charge value (%d-%d)" value:@"" table:@""], [IBminCharge intValue], fooInt]];
+        [IBChargeTxt setStringValue:[NSString localizedStringWithFormat:
+                                     NSLocalizedStringFromTableInBundle(@"Charge value (%d-%d)", nil, thisBundle, @""), [IBminCharge intValue], fooInt]];
     }
     else if( sender == IBupdateDelay ) {
         fooInt = [IBupdateDelay intValue];
         if( fooInt ) {
-            [IBupdateDelayTxt setStringValue:[NSString stringWithFormat:
-                [thisBundle localizedStringForKey:@"Refresh after %d min." value:@"" table:@""], fooInt]];
+            [IBupdateDelayTxt setStringValue:[NSString localizedStringWithFormat:
+                                              NSLocalizedStringFromTableInBundle(@"Refresh after %d min.", nil, thisBundle, @""), fooInt]];
         }
         else {
             [IBupdateDelayTxt setStringValue:
-                [thisBundle localizedStringForKey:@"Refresh: never" value:@"" table:@""]];
+             NSLocalizedStringFromTableInBundle(@"Refresh: never", nil, thisBundle, @"")];
         }
     }
 }
